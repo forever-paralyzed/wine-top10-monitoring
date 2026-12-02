@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:26:06.068Z",
+  "updatedAt": "2026-12-02T10:23:53.663Z",
   "wines": [
     {
       "overallPlace": 1,
@@ -32,10 +32,10 @@
       "producerRegion": "Dão",
       "enologist": "Sogrape",
       "searchQuery": "Touriga Nacional tinto",
-      "name": "2016 Blog by Tiago Cabaço tinto 12L",
-      "price": "1150",
-      "buyUrl": "https://www.garrafeiranacional.com/2016-blog-by-tiago-cabaco-tinto-12l.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6010674-0.jpg?___store=default"
+      "name": "2013 Chryseia tinto",
+      "price": "164.95",
+      "buyUrl": "https://www.garrafeiranacional.com/2013-chryseia-tinto.html",
+      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6060444-0.jpg?___store=default"
     },
     {
       "overallPlace": 4,
@@ -44,10 +44,10 @@
       "producerRegion": "Madeira",
       "enologist": "Justino's",
       "searchQuery": "Madeira doce",
-      "name": "1928 Madeira Izidro Quinado M Doce",
-      "price": "395",
-      "buyUrl": "https://www.garrafeiranacional.com/1928-madeira-izidro-quinado-m-doce.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/9/1/9180263-0.jpg?___store=default"
+      "name": "Madeira D'Oliveiras Doce 5 anos",
+      "price": "15.95",
+      "buyUrl": "https://www.garrafeiranacional.com/madeira-d-oliveiras-doce-5-anos.html",
+      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/9/1/9180307-0.jpg?___store=default"
     },
     {
       "overallPlace": 5,
@@ -80,10 +80,10 @@
       "producerRegion": "Dão",
       "enologist": "Classic Blend",
       "searchQuery": "Dao tinto Reserva",
-      "name": "2016 Quinta das Mestras Reserva Oaked Limited Edition tinto",
-      "price": "24.45",
-      "buyUrl": "https://www.garrafeiranacional.com/2016-quinta-das-mestras-reserva-oaked-limited-edition-tinto.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6041994-0.jpg?___store=default"
+      "name": "2023 Quinta do Cerrado Reserva tinto",
+      "price": "8.4",
+      "buyUrl": "https://www.garrafeiranacional.com/2023-quinta-do-cerrado-reserva-tinto.html",
+      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6042743-0.jpg?___store=default"
     },
     {
       "overallPlace": 8,
