@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:31:26.239Z",
+  "updatedAt": "2026-12-12T05:26:20.680Z",
   "wines": [
     {
       "overallPlace": 1,
@@ -8,10 +8,10 @@
       "producerRegion": "Douro",
       "enologist": "Taylor's / Kopke",
       "searchQuery": "Porto Tawny",
-      "name": "1890 Burmester Novidade Porto",
-      "price": "1290",
-      "buyUrl": "https://www.garrafeiranacional.com/1890-burmester-novidade-porto.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/3/1/3190002-0.jpg?___store=default"
+      "name": "Fonseca Tawny Porto",
+      "price": "9.95",
+      "buyUrl": "https://www.garrafeiranacional.com/fonseca-tawny-porto.html",
+      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/3/2/3200001-0.jpg?___store=default"
     },
     {
       "overallPlace": 2,
@@ -32,10 +32,10 @@
       "producerRegion": "Dão",
       "enologist": "Sogrape",
       "searchQuery": "Touriga Nacional tinto",
-      "name": "2016 Blog by Tiago Cabaço tinto 12L",
-      "price": "1150",
-      "buyUrl": "https://www.garrafeiranacional.com/2016-blog-by-tiago-cabaco-tinto-12l.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6010674-0.jpg?___store=default"
+      "name": "2008 Quinta do Vale Meão tinto",
+      "price": "369",
+      "buyUrl": "https://www.garrafeiranacional.com/2008-quinta-do-vale-me-o-tinto.html",
+      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6060188-0.jpg?___store=default"
     },
     {
       "overallPlace": 4,
@@ -44,10 +44,10 @@
       "producerRegion": "Madeira",
       "enologist": "Justino's",
       "searchQuery": "Madeira doce",
-      "name": "1928 Madeira Izidro Quinado M Doce",
-      "price": "395",
-      "buyUrl": "https://www.garrafeiranacional.com/1928-madeira-izidro-quinado-m-doce.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/9/1/9180263-0.jpg?___store=default"
+      "name": "1926 Madeira Adega Coop. Funchal Meio Doce Solera",
+      "price": "695",
+      "buyUrl": "https://www.garrafeiranacional.com/1926-madeira-adega-coop-funchal-meio-doce-solera.html",
+      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/9/1/9180405-0.jpg?___store=default"
     },
     {
       "overallPlace": 5,
@@ -56,10 +56,10 @@
       "producerRegion": "Douro",
       "enologist": "Barca Velha",
       "searchQuery": "Barca Velha",
-      "name": "1991 Barca Velha tinto",
-      "price": "890",
-      "buyUrl": "https://www.garrafeiranacional.com/1991-barca-velha-tinto.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6060106-0.jpg?___store=default"
+      "name": "1999 Barca Velha tinto",
+      "price": "895",
+      "buyUrl": "https://www.garrafeiranacional.com/1999-barca-velha-tinto.html",
+      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6060081-0.jpg?___store=default"
     },
     {
       "overallPlace": 6,
@@ -68,10 +68,10 @@
       "producerRegion": "Alentejo",
       "enologist": "Pêra-Manca",
       "searchQuery": "Pera-Manca tinto",
-      "name": "2001 Pera-Manca tinto",
-      "price": "819",
-      "buyUrl": "https://www.garrafeiranacional.com/2001-pera-manca-tinto.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6010092-0.jpg?___store=default"
+      "name": "2003 Pêra-Manca tinto",
+      "price": "799",
+      "buyUrl": "https://www.garrafeiranacional.com/2003-pera-manca-tinto.html",
+      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6010180-0.jpg?___store=default"
     },
     {
       "overallPlace": 7,
@@ -92,10 +92,10 @@
       "producerRegion": "Setúbal",
       "enologist": "José Maria da Fonseca",
       "searchQuery": "Moscatel de Setubal",
-      "name": "Moscatel de Setúbal José Maria da Fonseca Torna Viagem 50cl",
-      "price": "1390",
-      "buyUrl": "https://www.garrafeiranacional.com/moscatel-de-setubal-jose-maria-da-fonseca-torna-viagem-50cl.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/9/1/9120012-0.jpg?___store=default"
+      "name": "Moscatel de Setúbal Dona Ermelinda",
+      "price": "6.95",
+      "buyUrl": "https://www.garrafeiranacional.com/moscatel-de-setubal-dona-ermelinda.html",
+      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/9/1/9120034-0.jpg?___store=default"
     },
     {
       "overallPlace": 9,
@@ -104,10 +104,10 @@
       "producerRegion": "Bairrada",
       "enologist": "Filipa Pato",
       "searchQuery": "Baga tinto Bairrada",
-      "name": "2015 Niepoort Quinta de Baixo Poeirinho Baga tinto",
-      "price": "34.95",
-      "buyUrl": "https://www.garrafeiranacional.com/2015-niepoort-quinta-de-baixo-poeirinho-baga-tinto.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6030463-0.jpg?___store=default"
+      "name": "2008 Luís Pato Quinta do Ribeirinho Pé Franco tinto",
+      "price": "295",
+      "buyUrl": "https://www.garrafeiranacional.com/2008-luis-pato-quinta-do-ribeirinho-pe-franco-tinto.html",
+      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/4/6400292-0_1.jpg?___store=default"
     },
     {
       "overallPlace": 10,
@@ -116,10 +116,10 @@
       "producerRegion": "Portugal",
       "enologist": "Adega Velha",
       "searchQuery": "Aguardente Velha",
-      "name": "Aguardente Vínica Velha Palácio da Brejoeira Alvarinho",
-      "price": "124.95",
-      "buyUrl": "https://www.garrafeiranacional.com/aguardente-vinica-velha-palacio-da-brejoeira-alvarinho.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/4/0/4010050-0.jpg?___store=default"
+      "name": "Aguardente Conde de Amarante Velha 93cl",
+      "price": "199",
+      "buyUrl": "https://www.garrafeiranacional.com/aguardente-conde-de-amarante-velha-93cl.html",
+      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/i/m/img_4678.jpg?___store=default"
     }
   ]
 }
