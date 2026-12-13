@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:26:20.680Z",
+  "updatedAt": "2026-12-13T04:12:26.014Z",
   "wines": [
     {
       "overallPlace": 1,
@@ -8,10 +8,10 @@
       "producerRegion": "Douro",
       "enologist": "Taylor's / Kopke",
       "searchQuery": "Porto Tawny",
-      "name": "Fonseca Tawny Porto",
-      "price": "9.95",
-      "buyUrl": "https://www.garrafeiranacional.com/fonseca-tawny-porto.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/3/2/3200001-0.jpg?___store=default"
+      "name": "Porto Tawny",
+      "price": "Ошибка",
+      "buyUrl": "#",
+      "imageUrl": ""
     },
     {
       "overallPlace": 2,
@@ -20,10 +20,10 @@
       "producerRegion": "Minho",
       "enologist": "Anselmo Mendes",
       "searchQuery": "Vinho Verde branco",
-      "name": "Casal Garcia branco",
-      "price": "3.95",
-      "buyUrl": "https://www.garrafeiranacional.com/casal-garcia-branco.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6080013-0.jpg?___store=default"
+      "name": "Vinho Verde branco",
+      "price": "Ошибка",
+      "buyUrl": "#",
+      "imageUrl": ""
     },
     {
       "overallPlace": 3,
@@ -32,10 +32,10 @@
       "producerRegion": "Dão",
       "enologist": "Sogrape",
       "searchQuery": "Touriga Nacional tinto",
-      "name": "2008 Quinta do Vale Meão tinto",
-      "price": "369",
-      "buyUrl": "https://www.garrafeiranacional.com/2008-quinta-do-vale-me-o-tinto.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6060188-0.jpg?___store=default"
+      "name": "Touriga Nacional tinto",
+      "price": "Ошибка",
+      "buyUrl": "#",
+      "imageUrl": ""
     },
     {
       "overallPlace": 4,
@@ -44,10 +44,10 @@
       "producerRegion": "Madeira",
       "enologist": "Justino's",
       "searchQuery": "Madeira doce",
-      "name": "1926 Madeira Adega Coop. Funchal Meio Doce Solera",
-      "price": "695",
-      "buyUrl": "https://www.garrafeiranacional.com/1926-madeira-adega-coop-funchal-meio-doce-solera.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/9/1/9180405-0.jpg?___store=default"
+      "name": "Madeira doce",
+      "price": "Ошибка",
+      "buyUrl": "#",
+      "imageUrl": ""
     },
     {
       "overallPlace": 5,
@@ -56,10 +56,10 @@
       "producerRegion": "Douro",
       "enologist": "Barca Velha",
       "searchQuery": "Barca Velha",
-      "name": "1999 Barca Velha tinto",
-      "price": "895",
-      "buyUrl": "https://www.garrafeiranacional.com/1999-barca-velha-tinto.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6060081-0.jpg?___store=default"
+      "name": "Barca Velha",
+      "price": "Ошибка",
+      "buyUrl": "#",
+      "imageUrl": ""
     },
     {
       "overallPlace": 6,
@@ -68,10 +68,10 @@
       "producerRegion": "Alentejo",
       "enologist": "Pêra-Manca",
       "searchQuery": "Pera-Manca tinto",
-      "name": "2003 Pêra-Manca tinto",
-      "price": "799",
-      "buyUrl": "https://www.garrafeiranacional.com/2003-pera-manca-tinto.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6010180-0.jpg?___store=default"
+      "name": "Pera-Manca tinto",
+      "price": "Ошибка",
+      "buyUrl": "#",
+      "imageUrl": ""
     },
     {
       "overallPlace": 7,
@@ -80,10 +80,10 @@
       "producerRegion": "Dão",
       "enologist": "Classic Blend",
       "searchQuery": "Dao tinto Reserva",
-      "name": "2017 Quinta das Mestras Reserva Oaked Edição Limitada Joaquim tinto",
-      "price": "25.7",
-      "buyUrl": "https://www.garrafeiranacional.com/2017-quinta-das-mestras-reserva-oaked-limited-edition-joaquim-tinto.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/0/6041995-0.jpg?___store=default"
+      "name": "Dao tinto Reserva",
+      "price": "Ошибка",
+      "buyUrl": "#",
+      "imageUrl": ""
     },
     {
       "overallPlace": 8,
@@ -92,10 +92,10 @@
       "producerRegion": "Setúbal",
       "enologist": "José Maria da Fonseca",
       "searchQuery": "Moscatel de Setubal",
-      "name": "Moscatel de Setúbal Dona Ermelinda",
-      "price": "6.95",
-      "buyUrl": "https://www.garrafeiranacional.com/moscatel-de-setubal-dona-ermelinda.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/9/1/9120034-0.jpg?___store=default"
+      "name": "Moscatel de Setubal",
+      "price": "Ошибка",
+      "buyUrl": "#",
+      "imageUrl": ""
     },
     {
       "overallPlace": 9,
@@ -104,10 +104,10 @@
       "producerRegion": "Bairrada",
       "enologist": "Filipa Pato",
       "searchQuery": "Baga tinto Bairrada",
-      "name": "2008 Luís Pato Quinta do Ribeirinho Pé Franco tinto",
-      "price": "295",
-      "buyUrl": "https://www.garrafeiranacional.com/2008-luis-pato-quinta-do-ribeirinho-pe-franco-tinto.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/6/4/6400292-0_1.jpg?___store=default"
+      "name": "Baga tinto Bairrada",
+      "price": "Ошибка",
+      "buyUrl": "#",
+      "imageUrl": ""
     },
     {
       "overallPlace": 10,
@@ -116,10 +116,10 @@
       "producerRegion": "Portugal",
       "enologist": "Adega Velha",
       "searchQuery": "Aguardente Velha",
-      "name": "Aguardente Conde de Amarante Velha 93cl",
-      "price": "199",
-      "buyUrl": "https://www.garrafeiranacional.com/aguardente-conde-de-amarante-velha-93cl.html",
-      "imageUrl": "https://www.garrafeiranacional.com/media/catalog/product/cache/4ae8a1d90cde1bbfa43e717fa0766738/i/m/img_4678.jpg?___store=default"
+      "name": "Aguardente Velha",
+      "price": "Ошибка",
+      "buyUrl": "#",
+      "imageUrl": ""
     }
   ]
 }
