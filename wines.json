@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:09:59.796Z",
+  "updatedAt": "2026-12-21T20:56:46.922Z",
   "wines": [
     {
       "overallPlace": 1,
@@ -9,7 +9,7 @@
       "enologist": "Taylor's / Kopke",
       "searchQuery": "Porto Tawny",
       "name": "Porto Tawny",
-      "price": "Ошибка",
+      "price": "Н/Д",
       "buyUrl": "#",
       "imageUrl": ""
     },
@@ -21,7 +21,7 @@
       "enologist": "Anselmo Mendes",
       "searchQuery": "Vinho Verde branco",
       "name": "Vinho Verde branco",
-      "price": "Ошибка",
+      "price": "Н/Д",
       "buyUrl": "#",
       "imageUrl": ""
     },
@@ -33,7 +33,7 @@
       "enologist": "Sogrape",
       "searchQuery": "Touriga Nacional tinto",
       "name": "Touriga Nacional tinto",
-      "price": "Ошибка",
+      "price": "Н/Д",
       "buyUrl": "#",
       "imageUrl": ""
     },
@@ -45,7 +45,7 @@
       "enologist": "Justino's",
       "searchQuery": "Madeira doce",
       "name": "Madeira doce",
-      "price": "Ошибка",
+      "price": "Н/Д",
       "buyUrl": "#",
       "imageUrl": ""
     },
@@ -57,7 +57,7 @@
       "enologist": "Barca Velha",
       "searchQuery": "Barca Velha",
       "name": "Barca Velha",
-      "price": "Ошибка",
+      "price": "Н/Д",
       "buyUrl": "#",
       "imageUrl": ""
     },
@@ -69,7 +69,7 @@
       "enologist": "Pêra-Manca",
       "searchQuery": "Pera-Manca tinto",
       "name": "Pera-Manca tinto",
-      "price": "Ошибка",
+      "price": "Н/Д",
       "buyUrl": "#",
       "imageUrl": ""
     },
@@ -81,7 +81,7 @@
       "enologist": "Classic Blend",
       "searchQuery": "Dao tinto Reserva",
       "name": "Dao tinto Reserva",
-      "price": "Ошибка",
+      "price": "Н/Д",
       "buyUrl": "#",
       "imageUrl": ""
     },
@@ -93,7 +93,7 @@
       "enologist": "José Maria da Fonseca",
       "searchQuery": "Moscatel de Setubal",
       "name": "Moscatel de Setubal",
-      "price": "Ошибка",
+      "price": "Н/Д",
       "buyUrl": "#",
       "imageUrl": ""
     },
@@ -105,7 +105,7 @@
       "enologist": "Filipa Pato",
       "searchQuery": "Baga tinto Bairrada",
       "name": "Baga tinto Bairrada",
-      "price": "Ошибка",
+      "price": "Н/Д",
       "buyUrl": "#",
       "imageUrl": ""
     },
@@ -117,7 +117,7 @@
       "enologist": "Adega Velha",
       "searchQuery": "Aguardente Velha",
       "name": "Aguardente Velha",
-      "price": "Ошибка",
+      "price": "Н/Д",
       "buyUrl": "#",
       "imageUrl": ""
     }
